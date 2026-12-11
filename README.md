@@ -21,3 +21,10 @@ Lo hace aunque los productos y la categoría sigan igual.
 
 ### Q2
 ¿Se ha modificado necesariamente el DOM de Summary? Distingue cálculo, render y commit. Incluye una captura de consola de la situación inicial.
+
+No. Cuando cambia el reloj, Summary se ejecuta otra vez (render), pero sigue mostrando lo mismo: "Todos".
+Como no hay nada distinto que mostrar, React no cambia el DOM.
+
+- Cálculo: se ejecuta calculate.
+- Render: React ejecuta la función del componente.
+- Commit: React cambia de verdad lo que se ve en pantalla. Aquí no pasa.
